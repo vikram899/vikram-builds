@@ -2,7 +2,7 @@
 
 Personal site for **vikram.builds** — fitness, endurance sports, and storytelling.
 
-**Live:** https://vikram899.github.io/vikram-builds/
+**Live:** https://vikrambuilds.com
 
 Single-page, hand-illustrated "field journal" concept: a corkboard/logbook aesthetic
 with pinned SVG line-art illustrations, ink-stamp checkpoint markers, and a mix of
